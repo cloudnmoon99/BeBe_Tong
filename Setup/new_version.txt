@@ -1,5 +1,5 @@
 [New version]
 BeBe_Tong=7.0.3
 [setup_file]
-setup_filename=Setup_BeBe7_TONG_20261208.exe
+setup_filename=Setup_BeBe_TONG_20261208.exe
 
